@@ -55,3 +55,6 @@ Thumbs.db
 # ── Compiled extensions ───────────────────────────────────
 *.so
 *.dll
+
+# CARES 2027 aggregate result artifacts are tracked deliberately
+!experiments/cares2027_results/*.csv

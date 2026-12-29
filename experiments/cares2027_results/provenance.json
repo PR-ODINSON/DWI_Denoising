@@ -1,0 +1,21 @@
+{
+  "torch": "2.3.1+cu121",
+  "torchvision": "0.18.1+cu121",
+  "piq": "0.8.0",
+  "cuda": "12.1",
+  "device_names": [
+    "NVIDIA A100 80GB PCIe"
+  ],
+  "repo_sha256": {
+    "__init__.py": "4b98c9a10b19be2c4e2446b95c2e378b77ad1cffdfed29a87f1de829c30ee4ab",
+    "dataset.py": "c26266831a8355f09e2895b27b61b491478d4bc57f82b8cb5f937f1b4e649466",
+    "loss.py": "faf585c84e4847b1a457c12ce4441482648306ee83e874256a4aa40daea6dbff",
+    "model.py": "e1639c29b3605256eb4c2cd1e2d5af31b4fdb110838fcc11e07b34010ef74213",
+    "test.py": "889cac969edff5b1c5ebe04d3896695d3d767dd8693207add572ff2b39f55474",
+    "train.py": "1647faba7208901fec3207781f8d2845b414745136c23729f80c4d251df540ae",
+    "utils.py": "05cd24b4e6afcc73c0ef168e917de1d7df9663ce97c032895ad62ed64afa3e7b"
+  },
+  "script_sha256": "47df9dadf35ff8bdc842496cb009ae7967384bb3c46cd06faf671bf07086d395",
+  "manifest_sha256": "bdab9d9ac0b1c3a3df9661a099b8f74da847b94f7276a41f80d7a6c7d76a1665",
+  "tf32": false
+}

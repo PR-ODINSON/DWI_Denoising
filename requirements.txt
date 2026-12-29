@@ -1,0 +1,10 @@
+# Manuscript environment: PyTorch 2.3.1 (CUDA 12.1), torchvision 0.18.1, PIQ 0.8.0.
+# Install a torch build matching your CUDA version first if needed.
+torch
+torchvision
+PyWavelets
+piq==0.8.0
+tqdm
+Pillow
+numpy
+pandas
