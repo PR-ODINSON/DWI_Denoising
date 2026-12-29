@@ -223,7 +223,7 @@ committed; their hashes are recorded in that per-image file.
 
 | Component | Availability | Verification status |
 |---|---|---|
-| Combined model code | ours/model.py | audited; see tests/ |
+| Combined model code | ours/model.py | audited |
 | Image/wavelet variants | experiments/cares2027_revision.py | author-supplied, hash-verified |
 | Dataset preparation from NIfTI | not included | missing |
 | Prepared split + manifest | not included (manifest SHA-256 recorded) | missing artifact |
@@ -246,7 +246,6 @@ images/          earlier architecture illustration (historical)
 results/         historical qualitative triplets (provenance unverified)
 docs/            historical experiments
 experiments/     CARES 2027 author-supplied revision script + aggregate results
-tests/           smoke/static tests
 ```
 
 ## Limitations
